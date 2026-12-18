@@ -1,0 +1,57 @@
+name: Bug report
+description: A bug that a customer reported to Trovia support.
+labels: ["bug", "customer-reported"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for a bug or a customer-impacting incident that a customer reported to support.
+        Do not copy customer documents, answers or personal data into the issue. The support thread holds the detail.
+  - type: input
+    id: organization-id
+    attributes:
+      label: Organization ID
+      description: The ID of the customer organization. Do not use the organization name.
+    validations:
+      required: true
+  - type: input
+    id: support-thread
+    attributes:
+      label: Support thread
+      description: The link to the support email thread or the Slack message.
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      description: The priority that support set in the first response.
+      options:
+        - Critical
+        - High
+        - Normal
+        - Low
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+    validations:
+      required: true
