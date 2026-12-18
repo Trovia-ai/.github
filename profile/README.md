@@ -6,4 +6,4 @@ Trovia turns expert knowledge into trusted AI answers. Experts publish what they
 - **Support:** [support@trovia.ai](mailto:support@trovia.ai)
 - **Security reports:** [support@trovia.ai](mailto:support@trovia.ai). Write "Security" in the subject.
 
-Our code is private. This repository holds only the organization profile and the default issue forms.
+Our code is private. This repository holds only the organization profile.
